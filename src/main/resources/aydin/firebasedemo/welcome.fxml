@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="aydin.firebasedemo.AuthController"
+      alignment="CENTER" spacing="16" styleClass="screen-root">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24"/>
+    </padding>
+
+    <Label text="Welcome" styleClass="screen-title"/>
+
+    <VBox spacing="8" maxWidth="380" styleClass="card">
+        <Label text="Email"/>
+        <TextField fx:id="emailField" promptText="you@example.com"/>
+
+        <Label text="Password"/>
+        <PasswordField fx:id="passwordField" promptText="••••••••"/>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Register" onAction="#registerClicked" styleClass="primary-button"/>
+            <Button text="Sign In" onAction="#signInClicked"/>
+        </HBox>
+        <Label fx:id="statusLabel" styleClass="status-label"/>
+    </VBox>
+
+    <Label text="After sign in, you’ll go to the data access screen." styleClass="hint"/>
+</VBox>

@@ -1,0 +1,37 @@
+/* Global look */
+.screen-root {
+    -fx-font-family: "Segoe UI", system-ui, sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f7f8fb);
+}
+
+.screen-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 0 2 0;
+}
+
+.hint {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 12px;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-padding: 16;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 12, 0, 0, 6);
+}
+
+.button {
+    -fx-background-radius: 10;
+    -fx-padding: 8 14 8 14;
+}
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.status-label {
+    -fx-text-fill: #2563eb;
+}
